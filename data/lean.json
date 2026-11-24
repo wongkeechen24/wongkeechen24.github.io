@@ -1,44 +1,32 @@
 {
-  "updated": "2026-11-21T05:29:50+00:00",
+  "updated": "2026-11-24T08:14:52+00:00",
   "usd": {
-    "asof": "2026-11-19",
+    "asof": "2026-11-20",
     "policy_rate": 3.88,
-    "short_yield_6m": 4.42,
-    "yield_2y": 4.76,
-    "score_bp": 71.0,
-    "score_5d_ago_bp": 76.0,
-    "change_bp": -5.0,
+    "short_yield_6m": 4.38,
+    "yield_2y": 4.63,
+    "score_bp": 62.5,
+    "score_5d_ago_bp": 77.0,
+    "change_bp": -14.5,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-11-19",
+    "asof": "2026-11-20",
     "policy_rate": 2.5,
-    "short_yield_6m": 2.934,
-    "yield_2y": 3.293,
-    "score_bp": 61.3,
-    "score_5d_ago_bp": 57.9,
-    "change_bp": 3.4,
+    "short_yield_6m": 2.912,
+    "yield_2y": 3.22,
+    "score_bp": 56.6,
+    "score_5d_ago_bp": 57.3,
+    "change_bp": -0.7,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 9.7,
+    "usd_minus_eur_bp": 5.9,
     "reading": "about balanced"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-08-24",
-        "usd": 47.0,
-        "eur": 49.7,
-        "gap": -2.7
-      },
-      {
-        "date": "2026-08-25",
-        "usd": 43.0,
-        "eur": 46.5,
-        "gap": -3.5
-      },
       {
         "date": "2026-08-26",
         "usd": 43.5,
@@ -410,6 +398,12 @@
         "usd": 71.0,
         "eur": 61.3,
         "gap": 9.7
+      },
+      {
+        "date": "2026-11-20",
+        "usd": 62.5,
+        "eur": 56.6,
+        "gap": 5.9
       }
     ],
     "policy_changes": [
@@ -466,36 +460,68 @@
   "calendar": {
     "events": [
       {
-        "title": "ECB President Lagarde Speaks",
+        "title": "German Flash Manufacturing PMI",
         "currency": "EUR",
-        "time": "2026-11-20T08:15+00:00",
+        "time": "2026-11-23T08:30+00:00",
         "impact": "Medium",
-        "forecast": "",
-        "previous": ""
+        "forecast": "54.1",
+        "previous": "54.2"
       },
       {
-        "title": "Revised UoM Consumer Sentiment",
-        "currency": "USD",
-        "time": "2026-11-20T15:00+00:00",
+        "title": "German Flash Services PMI",
+        "currency": "EUR",
+        "time": "2026-11-23T08:30+00:00",
         "impact": "Medium",
-        "forecast": "51.7",
-        "previous": "51.0"
+        "forecast": "52.4",
+        "previous": "51.7"
       },
       {
-        "title": "Revised UoM Inflation Expectations",
+        "title": "Flash Manufacturing PMI",
         "currency": "USD",
-        "time": "2026-11-20T15:00+00:00",
+        "time": "2026-11-23T14:45+00:00",
         "impact": "Medium",
-        "forecast": "",
-        "previous": "4.3%"
+        "forecast": "54.5",
+        "previous": "56.0"
       },
       {
-        "title": "President Trump Speaks",
+        "title": "Flash Services PMI",
         "currency": "USD",
-        "time": "2026-11-20T17:00+00:00",
+        "time": "2026-11-23T14:45+00:00",
         "impact": "Medium",
-        "forecast": "",
-        "previous": ""
+        "forecast": "55.6",
+        "previous": "57.9"
+      },
+      {
+        "title": "CB Consumer Confidence",
+        "currency": "USD",
+        "time": "2026-11-24T15:00+00:00",
+        "impact": "Medium",
+        "forecast": "92.4",
+        "previous": "91.7"
+      },
+      {
+        "title": "Core PCE Price Index m/m",
+        "currency": "USD",
+        "time": "2026-11-25T13:30+00:00",
+        "impact": "High",
+        "forecast": "0.3%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Prelim GDP q/q",
+        "currency": "USD",
+        "time": "2026-11-25T13:30+00:00",
+        "impact": "High",
+        "forecast": "3.5%",
+        "previous": "3.4%"
+      },
+      {
+        "title": "Prelim GDP Price Index q/q",
+        "currency": "USD",
+        "time": "2026-11-25T13:30+00:00",
+        "impact": "Medium",
+        "forecast": "2.3%",
+        "previous": "2.3%"
       }
     ]
   },
