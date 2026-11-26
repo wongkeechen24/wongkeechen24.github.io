@@ -1,38 +1,32 @@
 {
-  "updated": "2026-11-25T06:52:11+00:00",
+  "updated": "2026-11-26T06:43:20+00:00",
   "usd": {
-    "asof": "2026-11-23",
+    "asof": "2026-11-24",
     "policy_rate": 3.88,
-    "short_yield_6m": 4.45,
+    "short_yield_6m": 4.46,
     "yield_2y": 4.63,
-    "score_bp": 66.0,
-    "score_5d_ago_bp": 74.5,
-    "change_bp": -8.5,
+    "score_bp": 66.5,
+    "score_5d_ago_bp": 72.5,
+    "change_bp": -6.0,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-11-23",
+    "asof": "2026-11-24",
     "policy_rate": 2.5,
     "short_yield_6m": 2.925,
-    "yield_2y": 3.212,
-    "score_bp": 56.8,
-    "score_5d_ago_bp": 60.0,
-    "change_bp": -3.2,
+    "yield_2y": 3.199,
+    "score_bp": 56.2,
+    "score_5d_ago_bp": 59.1,
+    "change_bp": -2.9,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 9.2,
+    "usd_minus_eur_bp": 10.3,
     "reading": "about balanced"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-08-27",
-        "usd": 44.0,
-        "eur": 49.6,
-        "gap": -5.6
-      },
       {
         "date": "2026-08-28",
         "usd": 55.0,
@@ -404,6 +398,12 @@
         "usd": 66.0,
         "eur": 56.8,
         "gap": 9.2
+      },
+      {
+        "date": "2026-11-24",
+        "usd": 66.5,
+        "eur": 56.2,
+        "gap": 10.3
       }
     ],
     "policy_changes": [
@@ -459,14 +459,6 @@
   },
   "calendar": {
     "events": [
-      {
-        "title": "CB Consumer Confidence",
-        "currency": "USD",
-        "time": "2026-11-24T15:00+00:00",
-        "impact": "Medium",
-        "forecast": "92.4",
-        "previous": "91.7"
-      },
       {
         "title": "Core PCE Price Index m/m",
         "currency": "USD",
