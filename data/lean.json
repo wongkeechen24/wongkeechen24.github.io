@@ -1,44 +1,32 @@
 {
-  "updated": "2026-11-28T06:09:33+00:00",
+  "updated": "2026-12-01T14:06:47+00:00",
   "usd": {
-    "asof": "2026-11-25",
+    "asof": "2026-11-27",
     "policy_rate": 3.88,
-    "short_yield_6m": 4.44,
-    "yield_2y": 4.61,
-    "score_bp": 64.5,
-    "score_5d_ago_bp": 73.5,
-    "change_bp": -9.0,
+    "short_yield_6m": 4.46,
+    "yield_2y": 4.69,
+    "score_bp": 69.5,
+    "score_5d_ago_bp": 71.0,
+    "change_bp": -1.5,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-11-26",
+    "asof": "2026-11-30",
     "policy_rate": 2.5,
-    "short_yield_6m": 2.944,
-    "yield_2y": 3.208,
-    "score_bp": 57.6,
-    "score_5d_ago_bp": 61.3,
-    "change_bp": -3.8,
+    "short_yield_6m": 2.945,
+    "yield_2y": 3.168,
+    "score_bp": 55.6,
+    "score_5d_ago_bp": 56.8,
+    "change_bp": -1.2,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 6.9,
+    "usd_minus_eur_bp": 13.9,
     "reading": "about balanced"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-08-31",
-        "usd": 53.5,
-        "eur": 54.1,
-        "gap": -0.6
-      },
-      {
-        "date": "2026-09-01",
-        "usd": 56.5,
-        "eur": 55.5,
-        "gap": 1.0
-      },
       {
         "date": "2026-09-02",
         "usd": 56.5,
@@ -410,6 +398,18 @@
         "usd": 64.5,
         "eur": 57.6,
         "gap": 6.9
+      },
+      {
+        "date": "2026-11-27",
+        "usd": 69.5,
+        "eur": 55.5,
+        "gap": 14.0
+      },
+      {
+        "date": "2026-11-30",
+        "usd": 69.5,
+        "eur": 55.6,
+        "gap": 13.9
       }
     ],
     "policy_changes": [
@@ -452,35 +452,148 @@
         "asof": "2026-09"
       },
       "cpi_yoy": {
-        "value": 4.0,
-        "prev": 3.8,
-        "asof": "2026-10"
+        "value": 3.7,
+        "prev": 4.0,
+        "asof": "2026-11"
       },
       "core_cpi_yoy": {
-        "value": 2.6,
-        "prev": 2.5,
-        "asof": "2026-10"
+        "value": 2.4,
+        "prev": 2.6,
+        "asof": "2026-11"
       }
     }
   },
   "calendar": {
-    "events": []
+    "events": [
+      {
+        "title": "ECB President Lagarde Speaks",
+        "currency": "EUR",
+        "time": "2026-11-30T14:30+00:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "ECB President Lagarde Speaks",
+        "currency": "EUR",
+        "time": "2026-11-30T16:30+00:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Core CPI Flash Estimate y/y",
+        "currency": "EUR",
+        "time": "2026-12-01T10:00+00:00",
+        "impact": "Medium",
+        "forecast": "2.6%",
+        "previous": "2.5%"
+      },
+      {
+        "title": "CPI Flash Estimate y/y",
+        "currency": "EUR",
+        "time": "2026-12-01T10:00+00:00",
+        "impact": "Medium",
+        "forecast": "3.8%",
+        "previous": "4.0%"
+      },
+      {
+        "title": "ISM Manufacturing PMI",
+        "currency": "USD",
+        "time": "2026-12-01T15:00+00:00",
+        "impact": "Medium",
+        "forecast": "55.0",
+        "previous": "55.5"
+      },
+      {
+        "title": "JOLTS Job Openings",
+        "currency": "USD",
+        "time": "2026-12-01T15:00+00:00",
+        "impact": "Medium",
+        "forecast": "7.44M",
+        "previous": "7.52M"
+      },
+      {
+        "title": "ECB President Lagarde Speaks",
+        "currency": "EUR",
+        "time": "2026-12-02T08:40+00:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "ECB President Lagarde Speaks",
+        "currency": "EUR",
+        "time": "2026-12-03T09:00+00:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "ISM Services PMI",
+        "currency": "USD",
+        "time": "2026-12-03T15:00+00:00",
+        "impact": "Medium",
+        "forecast": "54.6",
+        "previous": "54.5"
+      },
+      {
+        "title": "Average Hourly Earnings m/m",
+        "currency": "USD",
+        "time": "2026-12-04T13:30+00:00",
+        "impact": "High",
+        "forecast": "0.3%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "Non-Farm Employment Change",
+        "currency": "USD",
+        "time": "2026-12-04T13:30+00:00",
+        "impact": "High",
+        "forecast": "94K",
+        "previous": "165K"
+      },
+      {
+        "title": "Unemployment Rate",
+        "currency": "USD",
+        "time": "2026-12-04T13:30+00:00",
+        "impact": "High",
+        "forecast": "4.1%",
+        "previous": "4.1%"
+      },
+      {
+        "title": "Prelim UoM Consumer Sentiment",
+        "currency": "USD",
+        "time": "2026-12-04T15:00+00:00",
+        "impact": "Medium",
+        "forecast": "53.4",
+        "previous": "51.0"
+      },
+      {
+        "title": "Prelim UoM Inflation Expectations",
+        "currency": "USD",
+        "time": "2026-12-04T15:00+00:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": "4.3%"
+      }
+    ]
   },
   "cot": {
-    "asof": "2026-11-17",
-    "open_interest": 866032,
+    "asof": "2026-11-24",
+    "open_interest": 926089,
     "weeks": 52,
     "leveraged_funds": {
-      "net": -76587,
-      "change": -4911,
-      "pct_of_oi": -8.8,
-      "percentile_1y": 2
+      "net": -56223,
+      "change": 20364,
+      "pct_of_oi": -6.1,
+      "percentile_1y": 19
     },
     "asset_managers": {
-      "net": 147234,
-      "change": -18243,
-      "pct_of_oi": 17.0,
-      "percentile_1y": 2
+      "net": 150562,
+      "change": 3328,
+      "pct_of_oi": 16.3,
+      "percentile_1y": 4
     }
   }
 }
