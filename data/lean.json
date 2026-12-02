@@ -1,38 +1,32 @@
 {
-  "updated": "2026-12-01T14:06:47+00:00",
+  "updated": "2026-12-02T19:57:42+00:00",
   "usd": {
-    "asof": "2026-11-27",
-    "policy_rate": 3.88,
-    "short_yield_6m": 4.46,
-    "yield_2y": 4.69,
-    "score_bp": 69.5,
-    "score_5d_ago_bp": 71.0,
-    "change_bp": -1.5,
+    "asof": "2026-11-30",
+    "policy_rate": 3.89,
+    "short_yield_6m": 4.5,
+    "yield_2y": 4.74,
+    "score_bp": 73.0,
+    "score_5d_ago_bp": 61.5,
+    "change_bp": 11.5,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-11-30",
+    "asof": "2026-12-01",
     "policy_rate": 2.5,
-    "short_yield_6m": 2.945,
-    "yield_2y": 3.168,
-    "score_bp": 55.6,
-    "score_5d_ago_bp": 56.8,
-    "change_bp": -1.2,
+    "short_yield_6m": 2.95,
+    "yield_2y": 3.212,
+    "score_bp": 58.1,
+    "score_5d_ago_bp": 56.2,
+    "change_bp": 1.9,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 13.9,
+    "usd_minus_eur_bp": 14.9,
     "reading": "about balanced"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-09-02",
-        "usd": 56.5,
-        "eur": 59.4,
-        "gap": -2.9
-      },
       {
         "date": "2026-09-03",
         "usd": 51.5,
@@ -407,9 +401,15 @@
       },
       {
         "date": "2026-11-30",
-        "usd": 69.5,
+        "usd": 73.0,
         "eur": 55.6,
-        "gap": 13.9
+        "gap": 17.4
+      },
+      {
+        "date": "2026-12-01",
+        "usd": 73.0,
+        "eur": 58.1,
+        "gap": 14.9
       }
     ],
     "policy_changes": [
@@ -447,9 +447,9 @@
     },
     "eur": {
       "unemployment": {
-        "value": 6.5,
+        "value": 6.6,
         "prev": 6.5,
-        "asof": "2026-09"
+        "asof": "2026-10"
       },
       "cpi_yoy": {
         "value": 3.7,
@@ -465,54 +465,6 @@
   },
   "calendar": {
     "events": [
-      {
-        "title": "ECB President Lagarde Speaks",
-        "currency": "EUR",
-        "time": "2026-11-30T14:30+00:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "ECB President Lagarde Speaks",
-        "currency": "EUR",
-        "time": "2026-11-30T16:30+00:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Core CPI Flash Estimate y/y",
-        "currency": "EUR",
-        "time": "2026-12-01T10:00+00:00",
-        "impact": "Medium",
-        "forecast": "2.6%",
-        "previous": "2.5%"
-      },
-      {
-        "title": "CPI Flash Estimate y/y",
-        "currency": "EUR",
-        "time": "2026-12-01T10:00+00:00",
-        "impact": "Medium",
-        "forecast": "3.8%",
-        "previous": "4.0%"
-      },
-      {
-        "title": "ISM Manufacturing PMI",
-        "currency": "USD",
-        "time": "2026-12-01T15:00+00:00",
-        "impact": "Medium",
-        "forecast": "55.0",
-        "previous": "55.5"
-      },
-      {
-        "title": "JOLTS Job Openings",
-        "currency": "USD",
-        "time": "2026-12-01T15:00+00:00",
-        "impact": "Medium",
-        "forecast": "7.44M",
-        "previous": "7.52M"
-      },
       {
         "title": "ECB President Lagarde Speaks",
         "currency": "EUR",
@@ -550,7 +502,7 @@
         "currency": "USD",
         "time": "2026-12-04T13:30+00:00",
         "impact": "High",
-        "forecast": "94K",
+        "forecast": "92K",
         "previous": "165K"
       },
       {
