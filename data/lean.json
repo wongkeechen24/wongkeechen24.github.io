@@ -1,38 +1,32 @@
 {
-  "updated": "2026-12-02T19:57:42+00:00",
+  "updated": "2026-12-03T23:36:37+00:00",
   "usd": {
-    "asof": "2026-11-30",
+    "asof": "2026-12-02",
     "policy_rate": 3.89,
-    "short_yield_6m": 4.5,
-    "yield_2y": 4.74,
-    "score_bp": 73.0,
-    "score_5d_ago_bp": 61.5,
-    "change_bp": 11.5,
+    "short_yield_6m": 4.52,
+    "yield_2y": 4.86,
+    "score_bp": 80.0,
+    "score_5d_ago_bp": 65.5,
+    "change_bp": 14.5,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-12-01",
+    "asof": "2026-12-02",
     "policy_rate": 2.5,
-    "short_yield_6m": 2.95,
-    "yield_2y": 3.212,
-    "score_bp": 58.1,
-    "score_5d_ago_bp": 56.2,
-    "change_bp": 1.9,
+    "short_yield_6m": 2.961,
+    "yield_2y": 3.225,
+    "score_bp": 59.3,
+    "score_5d_ago_bp": 53.4,
+    "change_bp": 6.0,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 14.9,
-    "reading": "about balanced"
+    "usd_minus_eur_bp": 20.7,
+    "reading": "USD more hawkish than EUR"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-09-03",
-        "usd": 51.5,
-        "eur": 57.4,
-        "gap": -5.9
-      },
       {
         "date": "2026-09-04",
         "usd": 54.5,
@@ -407,9 +401,15 @@
       },
       {
         "date": "2026-12-01",
-        "usd": 73.0,
+        "usd": 79.0,
         "eur": 58.1,
-        "gap": 14.9
+        "gap": 20.9
+      },
+      {
+        "date": "2026-12-02",
+        "usd": 80.0,
+        "eur": 59.3,
+        "gap": 20.7
       }
     ],
     "policy_changes": [
@@ -465,14 +465,6 @@
   },
   "calendar": {
     "events": [
-      {
-        "title": "ECB President Lagarde Speaks",
-        "currency": "EUR",
-        "time": "2026-12-02T08:40+00:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-      },
       {
         "title": "ECB President Lagarde Speaks",
         "currency": "EUR",
