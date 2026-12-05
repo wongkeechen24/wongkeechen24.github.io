@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04T12:50:57+00:00",
+  "updated": "2026-12-05T05:53:49+00:00",
   "usd": {
-    "asof": "2026-12-02",
+    "asof": "2026-12-03",
     "policy_rate": 3.89,
     "short_yield_6m": 4.52,
     "yield_2y": 4.86,
     "score_bp": 80.0,
-    "score_5d_ago_bp": 65.5,
-    "change_bp": 14.5,
+    "score_5d_ago_bp": 63.5,
+    "change_bp": 16.5,
     "lean": "hawkish"
   },
   "eur": {
@@ -424,9 +424,9 @@
   "macro": {
     "usd": {
       "unemployment": {
-        "value": 4.1,
-        "prev": 4.2,
-        "asof": "2026-10-01"
+        "value": 4.0,
+        "prev": 4.1,
+        "asof": "2026-11-01"
       },
       "cpi_yoy": {
         "value": 3.95,
@@ -445,24 +445,20 @@
         "prev": 6.5,
         "asof": "2026-10"
       },
+      "cpi_yoy": {
+        "value": 3.7,
+        "prev": 4.0,
+        "asof": "2026-11"
+      },
       "core_cpi_yoy": {
         "value": 2.4,
         "prev": 2.6,
         "asof": "2026-11"
-      },
-      "error": "cpi_yoy: HTTP Error 503: Service Temporarily Unavailable"
+      }
     }
   },
   "calendar": {
     "events": [
-      {
-        "title": "ISM Services PMI",
-        "currency": "USD",
-        "time": "2026-12-03T15:00+00:00",
-        "impact": "Medium",
-        "forecast": "54.6",
-        "previous": "54.5"
-      },
       {
         "title": "Average Hourly Earnings m/m",
         "currency": "USD",
@@ -506,20 +502,20 @@
     ]
   },
   "cot": {
-    "asof": "2026-11-24",
-    "open_interest": 926089,
+    "asof": "2026-12-01",
+    "open_interest": 914133,
     "weeks": 52,
     "leveraged_funds": {
-      "net": -56223,
-      "change": 20364,
-      "pct_of_oi": -6.1,
-      "percentile_1y": 19
+      "net": -62701,
+      "change": -6478,
+      "pct_of_oi": -6.9,
+      "percentile_1y": 13
     },
     "asset_managers": {
-      "net": 150562,
-      "change": 3328,
-      "pct_of_oi": 16.3,
-      "percentile_1y": 4
+      "net": 188237,
+      "change": 37675,
+      "pct_of_oi": 20.6,
+      "percentile_1y": 10
     }
   }
 }
