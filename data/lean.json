@@ -1,38 +1,32 @@
 {
-  "updated": "2026-12-10T12:50:52+00:00",
+  "updated": "2026-12-11T13:32:59+00:00",
   "usd": {
-    "asof": "2026-12-08",
+    "asof": "2026-12-09",
     "policy_rate": 3.89,
     "short_yield_6m": 4.54,
-    "yield_2y": 4.83,
-    "score_bp": 79.5,
-    "score_5d_ago_bp": 79.0,
-    "change_bp": 0.5,
+    "yield_2y": 4.78,
+    "score_bp": 77.0,
+    "score_5d_ago_bp": 80.0,
+    "change_bp": -3.0,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-12-09",
+    "asof": "2026-12-10",
     "policy_rate": 2.5,
-    "short_yield_6m": 2.929,
-    "yield_2y": 3.122,
-    "score_bp": 52.6,
-    "score_5d_ago_bp": 59.3,
-    "change_bp": -6.7,
+    "short_yield_6m": 2.946,
+    "yield_2y": 3.124,
+    "score_bp": 53.5,
+    "score_5d_ago_bp": 56.5,
+    "change_bp": -3.0,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 26.9,
+    "usd_minus_eur_bp": 23.5,
     "reading": "USD more hawkish than EUR"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-09-11",
-        "usd": 74.5,
-        "eur": 76.4,
-        "gap": -1.9
-      },
       {
         "date": "2026-09-14",
         "usd": 78.5,
@@ -407,9 +401,15 @@
       },
       {
         "date": "2026-12-09",
-        "usd": 79.5,
+        "usd": 77.0,
         "eur": 52.6,
-        "gap": 26.9
+        "gap": 24.4
+      },
+      {
+        "date": "2026-12-10",
+        "usd": 77.0,
+        "eur": 53.5,
+        "gap": 23.5
       }
     ],
     "policy_changes": [
@@ -435,14 +435,14 @@
         "asof": "2026-11-01"
       },
       "cpi_yoy": {
-        "value": 3.95,
-        "prev": 3.72,
-        "asof": "2026-10-01"
+        "value": 3.73,
+        "prev": 3.95,
+        "asof": "2026-11-01"
       },
       "core_cpi_yoy": {
-        "value": 2.77,
-        "prev": 2.57,
-        "asof": "2026-10-01"
+        "value": 2.93,
+        "prev": 2.77,
+        "asof": "2026-11-01"
       }
     },
     "eur": {
@@ -465,70 +465,6 @@
   },
   "calendar": {
     "events": [
-      {
-        "title": "Federal Funds Rate",
-        "currency": "USD",
-        "time": "2026-12-09T19:00+00:00",
-        "impact": "High",
-        "forecast": "4.25%",
-        "previous": "4.00%"
-      },
-      {
-        "title": "FOMC Economic Projections",
-        "currency": "USD",
-        "time": "2026-12-09T19:00+00:00",
-        "impact": "High",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "FOMC Statement",
-        "currency": "USD",
-        "time": "2026-12-09T19:00+00:00",
-        "impact": "High",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "FOMC Press Conference",
-        "currency": "USD",
-        "time": "2026-12-09T19:30+00:00",
-        "impact": "High",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Core CPI m/m",
-        "currency": "USD",
-        "time": "2026-12-10T13:30+00:00",
-        "impact": "High",
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "title": "Core CPI y/y",
-        "currency": "USD",
-        "time": "2026-12-10T13:30+00:00",
-        "impact": "High",
-        "forecast": "2.9%",
-        "previous": "2.6%"
-      },
-      {
-        "title": "CPI m/m",
-        "currency": "USD",
-        "time": "2026-12-10T13:30+00:00",
-        "impact": "High",
-        "forecast": "-0.1%",
-        "previous": "0.4%"
-      },
-      {
-        "title": "CPI y/y",
-        "currency": "USD",
-        "time": "2026-12-10T13:30+00:00",
-        "impact": "High",
-        "forecast": "3.7%",
-        "previous": "3.7%"
-      },
       {
         "title": "FOMC Member Waller Speaks",
         "currency": "USD",
