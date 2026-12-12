@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T13:32:59+00:00",
+  "updated": "2026-12-12T13:34:55+00:00",
   "usd": {
-    "asof": "2026-12-09",
-    "policy_rate": 3.89,
+    "asof": "2026-12-10",
+    "policy_rate": 4.14,
     "short_yield_6m": 4.54,
     "yield_2y": 4.78,
-    "score_bp": 77.0,
-    "score_5d_ago_bp": 80.0,
+    "score_bp": 52.0,
+    "score_5d_ago_bp": 55.0,
     "change_bp": -3.0,
     "lean": "hawkish"
   },
@@ -21,8 +21,8 @@
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 23.5,
-    "reading": "USD more hawkish than EUR"
+    "usd_minus_eur_bp": -1.5,
+    "reading": "about balanced"
   },
   "history": {
     "days": 90,
@@ -407,9 +407,9 @@
       },
       {
         "date": "2026-12-10",
-        "usd": 77.0,
+        "usd": 52.0,
         "eur": 53.5,
-        "gap": 23.5
+        "gap": -1.5
       }
     ],
     "policy_changes": [
@@ -418,6 +418,12 @@
         "side": "usd",
         "from": 3.63,
         "to": 3.88
+      },
+      {
+        "date": "2026-12-10",
+        "side": "usd",
+        "from": 3.89,
+        "to": 4.14
       },
       {
         "date": "2026-09-16",
@@ -476,20 +482,20 @@
     ]
   },
   "cot": {
-    "asof": "2026-12-01",
-    "open_interest": 914133,
+    "asof": "2026-12-08",
+    "open_interest": 911914,
     "weeks": 52,
     "leveraged_funds": {
-      "net": -62701,
-      "change": -6478,
-      "pct_of_oi": -6.9,
-      "percentile_1y": 13
+      "net": -81580,
+      "change": -18879,
+      "pct_of_oi": -8.9,
+      "percentile_1y": 0
     },
     "asset_managers": {
-      "net": 188237,
-      "change": 37675,
-      "pct_of_oi": 20.6,
-      "percentile_1y": 10
+      "net": 241488,
+      "change": 53251,
+      "pct_of_oi": 26.5,
+      "percentile_1y": 31
     }
   }
 }
