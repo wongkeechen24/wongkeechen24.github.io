@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-15T18:10:51+00:00",
+  "updated": "2026-12-16T10:56:29+00:00",
   "usd": {
-    "asof": "2026-12-11",
+    "asof": "2026-12-14",
     "policy_rate": 4.14,
-    "short_yield_6m": 4.55,
-    "yield_2y": 4.74,
-    "score_bp": 50.5,
-    "score_5d_ago_bp": 51.0,
-    "change_bp": -0.5,
+    "short_yield_6m": 4.58,
+    "yield_2y": 4.72,
+    "score_bp": 51.0,
+    "score_5d_ago_bp": 52.5,
+    "change_bp": -1.5,
     "lean": "hawkish"
   },
   "eur": {
@@ -21,18 +21,12 @@
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": -0.1,
+    "usd_minus_eur_bp": 0.4,
     "reading": "about balanced"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-09-16",
-        "usd": 85.0,
-        "eur": 54.1,
-        "gap": 30.9
-      },
       {
         "date": "2026-09-17",
         "usd": 55.5,
@@ -407,9 +401,9 @@
       },
       {
         "date": "2026-12-14",
-        "usd": 50.5,
+        "usd": 51.0,
         "eur": 50.6,
-        "gap": -0.1
+        "gap": 0.4
       }
     ],
     "policy_changes": [
@@ -424,12 +418,6 @@
         "side": "usd",
         "from": 3.89,
         "to": 4.14
-      },
-      {
-        "date": "2026-09-16",
-        "side": "eur",
-        "from": 2.25,
-        "to": 2.5
       }
     ]
   },
