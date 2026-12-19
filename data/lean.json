@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-18T03:50:27+00:00",
+  "updated": "2026-12-19T03:45:47+00:00",
   "usd": {
-    "asof": "2026-12-16",
+    "asof": "2026-12-17",
     "policy_rate": 4.14,
-    "short_yield_6m": 4.58,
-    "yield_2y": 4.71,
-    "score_bp": 50.5,
+    "short_yield_6m": 4.6,
+    "yield_2y": 4.81,
+    "score_bp": 56.5,
     "score_5d_ago_bp": 52.0,
-    "change_bp": -1.5,
+    "change_bp": 4.5,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-12-16",
+    "asof": "2026-12-17",
     "policy_rate": 2.75,
-    "short_yield_6m": 2.946,
-    "yield_2y": 3.02,
-    "score_bp": 23.3,
-    "score_5d_ago_bp": 27.6,
-    "change_bp": -4.3,
-    "lean": "neutral"
+    "short_yield_6m": 2.975,
+    "yield_2y": 3.108,
+    "score_bp": 29.2,
+    "score_5d_ago_bp": 28.5,
+    "change_bp": 0.7,
+    "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 27.2,
+    "usd_minus_eur_bp": 27.3,
     "reading": "USD more hawkish than EUR"
   },
   "history": {
@@ -404,6 +404,12 @@
         "usd": 50.5,
         "eur": 48.3,
         "gap": 2.2
+      },
+      {
+        "date": "2026-12-17",
+        "usd": 56.5,
+        "eur": 54.2,
+        "gap": 2.3
       }
     ],
     "policy_changes": [
@@ -462,46 +468,6 @@
       {
         "title": "EU Economic Summit",
         "currency": "EUR",
-        "time": "2026-12-17T11:15+00:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Main Refinancing Rate",
-        "currency": "EUR",
-        "time": "2026-12-17T13:15+00:00",
-        "impact": "High",
-        "forecast": "2.90%",
-        "previous": "2.65%"
-      },
-      {
-        "title": "Monetary Policy Statement",
-        "currency": "EUR",
-        "time": "2026-12-17T13:15+00:00",
-        "impact": "High",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Philly Fed Manufacturing Index",
-        "currency": "USD",
-        "time": "2026-12-17T13:30+00:00",
-        "impact": "Medium",
-        "forecast": "12.3",
-        "previous": "6.3"
-      },
-      {
-        "title": "ECB Press Conference",
-        "currency": "EUR",
-        "time": "2026-12-17T13:45+00:00",
-        "impact": "High",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "EU Economic Summit",
-        "currency": "EUR",
         "time": "2026-12-18T11:15+00:00",
         "impact": "Medium",
         "forecast": "",
@@ -526,19 +492,19 @@
     ]
   },
   "cot": {
-    "asof": "2026-12-14",
-    "open_interest": 1008995,
+    "asof": "2026-12-16",
+    "open_interest": 846693,
     "weeks": 52,
     "leveraged_funds": {
-      "net": -76438,
-      "change": 5142,
-      "pct_of_oi": -7.6,
-      "percentile_1y": 6
+      "net": -79224,
+      "change": -2786,
+      "pct_of_oi": -9.4,
+      "percentile_1y": 2
     },
     "asset_managers": {
-      "net": 246047,
-      "change": 4559,
-      "pct_of_oi": 24.4,
+      "net": 241819,
+      "change": -4228,
+      "pct_of_oi": 28.6,
       "percentile_1y": 33
     }
   }
