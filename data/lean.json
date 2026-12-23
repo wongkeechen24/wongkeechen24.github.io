@@ -1,38 +1,32 @@
 {
-  "updated": "2026-12-22T05:26:19+00:00",
+  "updated": "2026-12-23T04:41:22+00:00",
   "usd": {
-    "asof": "2026-12-18",
+    "asof": "2026-12-21",
     "policy_rate": 4.14,
-    "short_yield_6m": 4.61,
-    "yield_2y": 4.81,
-    "score_bp": 57.0,
-    "score_5d_ago_bp": 50.5,
-    "change_bp": 6.5,
+    "short_yield_6m": 4.65,
+    "yield_2y": 4.86,
+    "score_bp": 61.5,
+    "score_5d_ago_bp": 51.0,
+    "change_bp": 10.5,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-12-18",
+    "asof": "2026-12-21",
     "policy_rate": 2.75,
-    "short_yield_6m": 2.977,
-    "yield_2y": 3.116,
-    "score_bp": 29.6,
-    "score_5d_ago_bp": 24.7,
-    "change_bp": 4.9,
+    "short_yield_6m": 2.967,
+    "yield_2y": 3.134,
+    "score_bp": 30.1,
+    "score_5d_ago_bp": 25.6,
+    "change_bp": 4.5,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 27.4,
+    "usd_minus_eur_bp": 31.4,
     "reading": "USD more hawkish than EUR"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-09-23",
-        "usd": 70.0,
-        "eur": 60.1,
-        "gap": 9.9
-      },
       {
         "date": "2026-09-24",
         "usd": 72.5,
@@ -404,6 +398,12 @@
         "usd": 57.0,
         "eur": 54.6,
         "gap": 2.4
+      },
+      {
+        "date": "2026-12-21",
+        "usd": 61.5,
+        "eur": 55.1,
+        "gap": 6.4
       }
     ],
     "policy_changes": [
