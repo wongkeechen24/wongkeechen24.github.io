@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:47:15+00:00",
+  "updated": "2026-12-25T04:31:43+00:00",
   "usd": {
     "asof": "2026-12-22",
     "policy_rate": 4.14,
@@ -11,28 +11,22 @@
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-12-22",
+    "asof": "2026-12-23",
     "policy_rate": 2.75,
-    "short_yield_6m": 2.973,
-    "yield_2y": 3.158,
-    "score_bp": 31.5,
-    "score_5d_ago_bp": 25.8,
-    "change_bp": 5.7,
+    "short_yield_6m": 2.969,
+    "yield_2y": 3.179,
+    "score_bp": 32.4,
+    "score_5d_ago_bp": 23.3,
+    "change_bp": 9.1,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 29.5,
+    "usd_minus_eur_bp": 28.6,
     "reading": "USD more hawkish than EUR"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-09-25",
-        "usd": 69.0,
-        "eur": 60.4,
-        "gap": 8.6
-      },
       {
         "date": "2026-09-28",
         "usd": 78.5,
@@ -404,6 +398,12 @@
         "usd": 61.0,
         "eur": 56.5,
         "gap": 4.5
+      },
+      {
+        "date": "2026-12-23",
+        "usd": 61.0,
+        "eur": 32.4,
+        "gap": 28.6
       }
     ],
     "policy_changes": [
@@ -458,32 +458,7 @@
     }
   },
   "calendar": {
-    "events": [
-      {
-        "title": "Core PCE Price Index m/m",
-        "currency": "USD",
-        "time": "2026-12-23T13:30+00:00",
-        "impact": "High",
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "title": "Final GDP q/q",
-        "currency": "USD",
-        "time": "2026-12-23T13:30+00:00",
-        "impact": "High",
-        "forecast": "4.3%",
-        "previous": "4.3%"
-      },
-      {
-        "title": "Final GDP Price Index q/q",
-        "currency": "USD",
-        "time": "2026-12-23T13:30+00:00",
-        "impact": "Medium",
-        "forecast": "1.9%",
-        "previous": "1.9%"
-      }
-    ]
+    "events": []
   },
   "cot": {
     "asof": "2026-12-21",
