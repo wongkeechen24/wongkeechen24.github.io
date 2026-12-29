@@ -1,44 +1,32 @@
 {
-  "updated": "2026-12-26T04:29:34+00:00",
+  "updated": "2026-12-29T05:49:57+00:00",
   "usd": {
-    "asof": "2026-12-22",
+    "asof": "2026-12-24",
     "policy_rate": 4.14,
-    "short_yield_6m": 4.65,
+    "short_yield_6m": 4.66,
     "yield_2y": 4.85,
-    "score_bp": 61.0,
-    "score_5d_ago_bp": 48.5,
-    "change_bp": 12.5,
+    "score_bp": 61.5,
+    "score_5d_ago_bp": 56.5,
+    "change_bp": 5.0,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-12-23",
+    "asof": "2026-12-24",
     "policy_rate": 2.75,
-    "short_yield_6m": 2.969,
-    "yield_2y": 3.179,
-    "score_bp": 32.4,
-    "score_5d_ago_bp": 23.3,
-    "change_bp": 9.1,
+    "short_yield_6m": 2.999,
+    "yield_2y": 3.177,
+    "score_bp": 33.8,
+    "score_5d_ago_bp": 29.2,
+    "change_bp": 4.7,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 28.6,
+    "usd_minus_eur_bp": 27.7,
     "reading": "USD more hawkish than EUR"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-09-28",
-        "usd": 78.5,
-        "eur": 59.0,
-        "gap": 19.5
-      },
-      {
-        "date": "2026-09-29",
-        "usd": 74.5,
-        "eur": 57.9,
-        "gap": 16.6
-      },
       {
         "date": "2026-09-30",
         "usd": 72.5,
@@ -401,9 +389,15 @@
       },
       {
         "date": "2026-12-23",
-        "usd": 61.0,
+        "usd": 62.0,
         "eur": 32.4,
-        "gap": 28.6
+        "gap": 29.6
+      },
+      {
+        "date": "2026-12-24",
+        "usd": 61.5,
+        "eur": 33.8,
+        "gap": 27.7
       }
     ],
     "policy_changes": [
@@ -458,7 +452,24 @@
     }
   },
   "calendar": {
-    "events": []
+    "events": [
+      {
+        "title": "President Trump Speaks",
+        "currency": "USD",
+        "time": "2026-12-28T14:30+00:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Meeting Minutes",
+        "currency": "USD",
+        "time": "2026-12-30T19:00+00:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      }
+    ]
   },
   "cot": {
     "asof": "2026-12-21",
