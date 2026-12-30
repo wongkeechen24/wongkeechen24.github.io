@@ -1,38 +1,32 @@
 {
-  "updated": "2026-12-29T05:49:57+00:00",
+  "updated": "2026-12-30T04:50:30+00:00",
   "usd": {
-    "asof": "2026-12-24",
+    "asof": "2026-12-28",
     "policy_rate": 4.14,
-    "short_yield_6m": 4.66,
+    "short_yield_6m": 4.64,
     "yield_2y": 4.85,
-    "score_bp": 61.5,
-    "score_5d_ago_bp": 56.5,
-    "change_bp": 5.0,
+    "score_bp": 60.5,
+    "score_5d_ago_bp": 57.0,
+    "change_bp": 3.5,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-12-24",
+    "asof": "2026-12-28",
     "policy_rate": 2.75,
-    "short_yield_6m": 2.999,
-    "yield_2y": 3.177,
-    "score_bp": 33.8,
-    "score_5d_ago_bp": 29.2,
-    "change_bp": 4.7,
+    "short_yield_6m": 2.978,
+    "yield_2y": 3.166,
+    "score_bp": 32.2,
+    "score_5d_ago_bp": 29.6,
+    "change_bp": 2.6,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 27.7,
+    "usd_minus_eur_bp": 28.3,
     "reading": "USD more hawkish than EUR"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-09-30",
-        "usd": 72.5,
-        "eur": 55.2,
-        "gap": 17.3
-      },
       {
         "date": "2026-10-01",
         "usd": 64.5,
@@ -398,6 +392,12 @@
         "usd": 61.5,
         "eur": 33.8,
         "gap": 27.7
+      },
+      {
+        "date": "2026-12-28",
+        "usd": 60.5,
+        "eur": 32.2,
+        "gap": 28.3
       }
     ],
     "policy_changes": [
@@ -453,14 +453,6 @@
   },
   "calendar": {
     "events": [
-      {
-        "title": "President Trump Speaks",
-        "currency": "USD",
-        "time": "2026-12-28T14:30+00:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-      },
       {
         "title": "FOMC Meeting Minutes",
         "currency": "USD",
