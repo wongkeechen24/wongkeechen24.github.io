@@ -1,38 +1,32 @@
 {
-  "updated": "2026-12-30T04:50:30+00:00",
+  "updated": "2026-12-31T04:54:46+00:00",
   "usd": {
-    "asof": "2026-12-28",
+    "asof": "2026-12-29",
     "policy_rate": 4.14,
-    "short_yield_6m": 4.64,
+    "short_yield_6m": 4.63,
     "yield_2y": 4.85,
-    "score_bp": 60.5,
-    "score_5d_ago_bp": 57.0,
-    "change_bp": 3.5,
+    "score_bp": 60.0,
+    "score_5d_ago_bp": 61.5,
+    "change_bp": -1.5,
     "lean": "hawkish"
   },
   "eur": {
-    "asof": "2026-12-28",
+    "asof": "2026-12-29",
     "policy_rate": 2.75,
-    "short_yield_6m": 2.978,
-    "yield_2y": 3.166,
-    "score_bp": 32.2,
-    "score_5d_ago_bp": 29.6,
-    "change_bp": 2.6,
+    "short_yield_6m": 2.993,
+    "yield_2y": 3.191,
+    "score_bp": 34.2,
+    "score_5d_ago_bp": 30.1,
+    "change_bp": 4.1,
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 28.3,
+    "usd_minus_eur_bp": 25.8,
     "reading": "USD more hawkish than EUR"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-10-01",
-        "usd": 64.5,
-        "eur": 56.4,
-        "gap": 8.1
-      },
       {
         "date": "2026-10-02",
         "usd": 67.0,
@@ -398,6 +392,12 @@
         "usd": 60.5,
         "eur": 32.2,
         "gap": 28.3
+      },
+      {
+        "date": "2026-12-29",
+        "usd": 60.0,
+        "eur": 34.2,
+        "gap": 25.8
       }
     ],
     "policy_changes": [
@@ -464,20 +464,20 @@
     ]
   },
   "cot": {
-    "asof": "2026-12-21",
-    "open_interest": 849851,
+    "asof": "2026-12-28",
+    "open_interest": 858051,
     "weeks": 52,
     "leveraged_funds": {
-      "net": -80125,
-      "change": -901,
-      "pct_of_oi": -9.4,
-      "percentile_1y": 2
+      "net": -84354,
+      "change": -4229,
+      "pct_of_oi": -9.8,
+      "percentile_1y": 0
     },
     "asset_managers": {
-      "net": 247123,
-      "change": 5304,
-      "pct_of_oi": 29.1,
-      "percentile_1y": 37
+      "net": 238972,
+      "change": -8151,
+      "pct_of_oi": 27.9,
+      "percentile_1y": 31
     }
   }
 }
