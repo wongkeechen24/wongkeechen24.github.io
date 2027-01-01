@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-31T04:54:46+00:00",
+  "updated": "2027-01-01T05:15:01+00:00",
   "usd": {
-    "asof": "2026-12-29",
+    "asof": "2026-12-30",
     "policy_rate": 4.14,
-    "short_yield_6m": 4.63,
-    "yield_2y": 4.85,
-    "score_bp": 60.0,
-    "score_5d_ago_bp": 61.5,
-    "change_bp": -1.5,
+    "short_yield_6m": 4.62,
+    "yield_2y": 4.83,
+    "score_bp": 58.5,
+    "score_5d_ago_bp": 61.0,
+    "change_bp": -2.5,
     "lean": "hawkish"
   },
   "eur": {
@@ -21,18 +21,12 @@
     "lean": "hawkish"
   },
   "relative": {
-    "usd_minus_eur_bp": 25.8,
+    "usd_minus_eur_bp": 24.3,
     "reading": "USD more hawkish than EUR"
   },
   "history": {
     "days": 90,
     "points": [
-      {
-        "date": "2026-10-02",
-        "usd": 67.0,
-        "eur": 56.0,
-        "gap": 11.0
-      },
       {
         "date": "2026-10-05",
         "usd": 69.0,
@@ -398,6 +392,12 @@
         "usd": 60.0,
         "eur": 34.2,
         "gap": 25.8
+      },
+      {
+        "date": "2026-12-30",
+        "usd": 58.5,
+        "eur": 34.2,
+        "gap": 24.3
       }
     ],
     "policy_changes": [
@@ -452,32 +452,9 @@
     }
   },
   "calendar": {
-    "events": [
-      {
-        "title": "FOMC Meeting Minutes",
-        "currency": "USD",
-        "time": "2026-12-30T19:00+00:00",
-        "impact": "High",
-        "forecast": "",
-        "previous": ""
-      }
-    ]
+    "events": []
   },
   "cot": {
-    "asof": "2026-12-28",
-    "open_interest": 858051,
-    "weeks": 52,
-    "leveraged_funds": {
-      "net": -84354,
-      "change": -4229,
-      "pct_of_oi": -9.8,
-      "percentile_1y": 0
-    },
-    "asset_managers": {
-      "net": 238972,
-      "change": -8151,
-      "pct_of_oi": 27.9,
-      "percentile_1y": 31
-    }
+    "error": "HTTP Error 500: Server Error"
   }
 }
