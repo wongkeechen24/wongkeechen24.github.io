@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:15:01+00:00",
+  "updated": "2027-01-02T04:45:34+00:00",
   "usd": {
     "asof": "2026-12-30",
     "policy_rate": 4.14,
@@ -452,9 +452,32 @@
     }
   },
   "calendar": {
-    "events": []
+    "events": [
+      {
+        "title": "President Trump Speaks",
+        "currency": "USD",
+        "time": "2027-01-02T14:00+00:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
+      }
+    ]
   },
   "cot": {
-    "error": "HTTP Error 500: Server Error"
+    "asof": "2026-12-28",
+    "open_interest": 858051,
+    "weeks": 52,
+    "leveraged_funds": {
+      "net": -84354,
+      "change": -4229,
+      "pct_of_oi": -9.8,
+      "percentile_1y": 0
+    },
+    "asset_managers": {
+      "net": 238972,
+      "change": -8151,
+      "pct_of_oi": 27.9,
+      "percentile_1y": 31
+    }
   }
 }
